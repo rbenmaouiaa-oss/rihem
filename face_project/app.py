@@ -6,6 +6,8 @@ from supabase import create_client
 from datetime import datetime
 import json
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 # ================= SUPABASE =================
